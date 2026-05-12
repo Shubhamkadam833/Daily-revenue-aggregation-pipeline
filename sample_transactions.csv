@@ -1,0 +1,16 @@
+transaction_id,account_id,transaction_date,amount,currency,transaction_type,description,source_system
+TXN001,ACC1001,2024-01-15,1500.00,USD,CREDIT,Direct deposit payroll January,PAYROLL_SYSTEM
+TXN002,ACC1001,2024-01-16,-250.75,USD,DEBIT,Utility bill payment January,BILL_PAY
+TXN003,ACC1002,2024-01-16,8200.00,USD,TRANSFER,Wire transfer from savings account,WIRE_SYSTEM
+TXN004,ACC1003,2024-01-17,-45.00,USD,FEE,Monthly account maintenance fee,CORE_BANKING
+TXN005,ACC1001,2024-01-18,3000.00,EUR,CREDIT,International client payment received,SWIFT_GATEWAY
+TXN006,ACC1002,2024-01-19,-1200.00,USD,DEBIT,Vendor payment invoice 9823,ACCOUNTS_PAYABLE
+TXN007,ACC1004,2024-01-20,500.00,GBP,CREDIT,Refund for cancelled order 4421,ECOMMERCE_PLATFORM
+TXN008,ACC1003,2024-01-21,-89.99,USD,DEBIT,Software subscription renewal,BILL_PAY
+TXN009,ACC1001,2024-01-22,12000.00,USD,CREDIT,Client retainer payment February,CRM_SYSTEM
+TXN010,ACC1002,2024-01-23,-300.00,USD,REVERSAL,Reversal of duplicate charge TXN006,CORE_BANKING
+TXN011,ACC1004,2024-01-24,,USD,DEBIT,Missing amount field test record,CORE_BANKING
+TXN012,ACC1003,2024-01-25,750.00,XYZ,CREDIT,Invalid currency code test record,SWIFT_GATEWAY
+TXN013,,2024-01-26,1000.00,USD,CREDIT,Missing account ID test record,PAYROLL_SYSTEM
+TXN014,ACC1001,BAD-DATE,425.50,USD,DEBIT,Bad date format test record,BILL_PAY
+TXN015,ACC1002,2024-01-28,0.00,USD,TRANSFER,Zero amount test record,WIRE_SYSTEM
